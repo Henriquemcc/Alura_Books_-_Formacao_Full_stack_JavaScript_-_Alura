@@ -4,7 +4,7 @@ import './estilo.css';
 function Logo() {
     return (
         <div className='logo'>
-            <img src={logo} alt="Logo do AluraBooks"></img>
+            <img src={logo} alt="Logo do AluraBooks" className='logo-img'></img>
             <p><strong>Alura</strong>Books</p>
         </div>
     );
