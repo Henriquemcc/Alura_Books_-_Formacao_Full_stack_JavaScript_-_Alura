@@ -9,6 +9,10 @@
   display: flex;
 }
 
+.opcoes {
+  display: flex;
+}
+
 li {
   list-style: none;
 }

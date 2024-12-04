@@ -6,7 +6,7 @@ function App() {
     <div className="App">
       <header className="App-header">
           <Logo></Logo>
-          <ul>
+          <ul className='opcoes'>
               <li><p>CATEGORIAS</p></li>
               <li><p>MINHA ESTANTE</p></li>
               <li><p>FAVORITOS</p></li>
