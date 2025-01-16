@@ -20,7 +20,7 @@ const NovosLivrosContainer = styled.div`
 function UltimosLancamentos() {
     return (
         <UltimosLancamentosContainer>
-            <Titulo cor="#000">ÚLTIMOS LANÇAMENTOS</Titulo>
+            <Titulo cor="#EB9B00">ÚLTIMOS LANÇAMENTOS</Titulo>
             <NovosLivrosContainer>
                 {livros.map(livro => (
                     <img src={livro.src} alt={"Capa do livro " + livro.nome}/>
