@@ -15,3 +15,11 @@ Os arquivos oficiais do curso, desenvolvidos pelo instrutor, estão disponíveis
 Os cursos em que estes arquivos foram desenvolvidos:
 
 [<img src="https://www.alura.com.br/assets/api/cursos/react-crie-primeira-pagina-web.svg" width="16px" height="16px"> React: comece seu projeto full stack](https://cursos.alura.com.br/course/react-crie-primeira-pagina-web).
+
+## Como Executar
+
+Para executar este programa, na pasta do projeto abra um terminal (ou prompt de comando) e digite o seguinte comando:
+
+```
+npm start
+```
