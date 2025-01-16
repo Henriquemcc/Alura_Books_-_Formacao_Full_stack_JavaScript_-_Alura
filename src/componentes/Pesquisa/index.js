@@ -45,6 +45,11 @@ const Resultado = styled.div`
 function Pesquisa() {
 
     const [livrosPesquisados, setLivrosPesquisados] = useState([]);
+    function fazPesquisa(evento) {
+        const textoDigitado = evento.target.value;
+        const resultadoPesquisa = livros.filter( livro => livro.nome.includes(textoDigitado));
+        setLivrosPesquisados(resultadoPesquisa);
+    }
 
     return (
         <PesquisaContainer>
@@ -52,11 +57,7 @@ function Pesquisa() {
             <Subtitulo>Encontre o seu livro em nossa estante.</Subtitulo>
             <Input
             placeholder="Escreva sua próxima leitura"
-            onBlur={evento => {
-                const textoDigitado = evento.target.value;
-                const resultadoPesquisa = livros.filter( livro => livro.nome.includes(textoDigitado));
-                setLivrosPesquisados(resultadoPesquisa);
-            }}/>
+            onBlur={evento => fazPesquisa(evento)}/>
             { livrosPesquisados.map( livro => (
                 <Resultado>
                     <p>{livro.nome}</p>
