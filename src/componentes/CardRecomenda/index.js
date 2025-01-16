@@ -1,4 +1,5 @@
 import styled from "styled-components";
+import { Titulo } from "../Titulo";
 
 const Card = styled.div`
     align-items: center;
@@ -47,7 +48,7 @@ function CardRecomenda({ titulo, subtitlo, descricao, img }) {
     return (
         <Card>
             <div>
-                <h3>{titulo}</h3>
+                <Titulo tamanhoFonte="16px" cor="#EB9B00" alinhamento="left">{titulo}</Titulo>
                 <Subtitulo>{subtitlo}</Subtitulo>
                 <Descricao>{descricao}</Descricao>
             </div>
