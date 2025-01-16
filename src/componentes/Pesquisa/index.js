@@ -28,7 +28,6 @@ const Subtitulo = styled.h3`
 function Pesquisa() {
 
     const [livrosPesquisados, setLivrosPesquisados] = useState([]);
-    console.log(livrosPesquisados);
 
     return (
         <PesquisaContainer>
@@ -41,6 +40,12 @@ function Pesquisa() {
                 const resultadoPesquisa = livros.filter( livro => livro.nome.includes(textoDigitado));
                 setLivrosPesquisados(resultadoPesquisa);
             }}/>
+            { livrosPesquisados.map( livro => (
+                <div>
+                    <p>{livro.nome}</p>
+                    <img src={livro.src} alt={"Capa do livro " + livro.nome} />
+                </div>
+            )) }
         </PesquisaContainer>
     );
 }
